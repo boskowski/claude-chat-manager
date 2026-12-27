@@ -1,0 +1,35 @@
+{
+  "name": "claude-chat-manager",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Chrome and Microsoft Edge MV3 extension to search, filter, preview, export, star, and bulk-delete Claude.ai chats",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "dompurify": "^3.2.5",
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.511.0",
+    "marked": "^15.0.12",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.320",
+    "@types/dompurify": "^3.2.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
