@@ -4,10 +4,19 @@
   "private": true,
   "license": "MIT",
   "description": "Chrome and Microsoft Edge MV3 extension to search, filter, preview, export, star, and bulk-delete Claude.ai chats",
+  "homepage": "https://github.com/boskowski/claude-chat-manager",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/boskowski/claude-chat-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boskowski/claude-chat-manager/issues"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "pack": "npm run build && node scripts/package-extension.mjs",
     "test": "vitest run",
     "test:watch": "vitest",
     "icons": "node scripts/generate-icons.mjs"

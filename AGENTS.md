@@ -10,6 +10,7 @@
 - `npm run icons` — regenerate `public/icons/icon-{16,48,128}.png` via [scripts/generate-icons.mjs](scripts/generate-icons.mjs).
 - `npm test` — run Vitest unit and React DOM integration tests (`src/**/*.test.ts(x)`).
 - `npm run build` — run `tsc --noEmit && vite build` into `dist/`.
+- `npm run pack` — build `dist/` and package a clean release ZIP into `release/`.
 - Demo mode (offline UI verification without touching real Claude data): `npx vite preview --host 127.0.0.1 --port 4173` and open `http://127.0.0.1:4173/manager.html?demo=1`.
 
 ## Layout

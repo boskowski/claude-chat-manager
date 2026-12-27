@@ -21,22 +21,32 @@ Manifest V3 browser extension for **Google Chrome** and **Microsoft Edge** to br
 
 All synced conversation data stays strictly on your device in browser-local IndexedDB storage. The extension uses zero analytics, zero third-party servers, and minimal host permission (`https://claude.ai/*`).
 
-## Build & Test
+## Install (Chrome or Microsoft Edge)
+
+### Option 1: From GitHub Releases (recommended, no build required)
+
+1. Download the latest `chat-manager-for-claude-v*.zip` archive from the [Releases page](https://github.com/boskowski/claude-chat-manager/releases/latest).
+2. Extract the ZIP archive into a permanent folder on your computer (for example `~/Extensions/chat-manager-for-claude`). Do not delete this folder after installing.
+3. Open `chrome://extensions` (Google Chrome) or `edge://extensions` (Microsoft Edge) in a browser profile signed in to `https://claude.ai`.
+4. Enable **Developer mode** (top-right in Chrome, left sidebar in Edge).
+5. Click **Load unpacked** and select the extracted folder (the folder containing `manifest.json`).
+6. Pin the **Chat Manager for Claude** icon to the toolbar and click it, or press `Alt+Shift+C`.
+
+> **Updating:** Download the new release ZIP, extract its contents over the same folder, then click the reload icon on the extension card in `chrome://extensions` or `edge://extensions`.
+
+### Option 2: Build from Source
 
 ```bash
+git clone https://github.com/boskowski/claude-chat-manager.git
+cd claude-chat-manager
 npm install
-npm run icons
 npm test
 npm run build
 ```
 
-## Install Unpacked (Chrome or Microsoft Edge)
+Then follow steps 3–6 above and select the generated `dist/` folder when clicking **Load unpacked**.
 
-1. Run `npm install && npm run icons && npm run build`.
-2. Open `chrome://extensions` (Chrome) or `edge://extensions` (Edge) in a profile signed in to `https://claude.ai`.
-3. Enable **Developer mode**.
-4. Click **Load unpacked** and select the `dist/` directory.
-5. Click the **Chat Manager for Claude** toolbar icon (or press `Alt+Shift+C`).
+Run `npm run pack` to create a release ZIP in `release/`.
 
 ## Offline Demo Mode
 
@@ -51,4 +61,4 @@ Open `http://127.0.0.1:4173/manager.html?demo=1`.
 
 ## License
 
-MIT
+[MIT](LICENSE)
