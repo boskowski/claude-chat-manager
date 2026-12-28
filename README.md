@@ -19,7 +19,7 @@ Manifest V3 browser extension for **Google Chrome** and **Microsoft Edge** to br
 
 ## Privacy
 
-All synced conversation data stays strictly on your device in browser-local IndexedDB storage. The extension uses zero analytics, zero third-party servers, and minimal host permission (`https://claude.ai/*`).
+All synced conversation data stays strictly on your device in browser-local IndexedDB storage. The extension uses zero analytics, zero third-party servers, and minimal host permission (`https://claude.ai/*`). See [PRIVACY.md](PRIVACY.md).
 
 ## Install (Chrome or Microsoft Edge)
 
